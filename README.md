@@ -78,13 +78,14 @@ Schedule Reels from a sidebar injected straight into instagram.com, then cross-p
 
 ## More things I've built
 
-**Backend and APIs**
+**Backend and full-stack**
 - [Mini Plant Store API](https://github.com/manikanta201104/Plant_Backend): REST catalog with search, category filters, Joi validation and admin CRUD with image upload (Express, MongoDB). Paired with a [React frontend](https://github.com/manikanta201104/mini-plant-store).
 - [Video platform backend](https://github.com/manikanta201104/Backend-project): auth with access and refresh tokens, Cloudinary uploads and paginated aggregation pipelines (Express, MongoDB).
 - [File sharing service](https://github.com/manikanta201104/Filesharing_Backend): upload, expiring download links and email delivery (Express, MongoDB, Multer).
 - [Unified feedback inbox](https://github.com/manikanta201104/unified-feedback-inbox): Express and Prisma backend with a Next.js and React Query frontend.
 - [Transcription API](https://github.com/manikanta201104/Transcribe-Backend): audio upload to text with Groq's Whisper models.
 - A bilingual (English and Telugu) website and API for a legal practice: an advocate dashboard, file uploads to S3 and email through AWS SES, deployed on AWS Lambda.
+- Habit and sleep tracker: Next.js 14, Prisma and PostgreSQL, JWT auth and Recharts analytics.
 - [Courier management system](https://github.com/manikanta201104/courier_management_system): DBMS project in PHP and MySQL, containerised with Docker.
 
 **AI and data**
@@ -96,7 +97,6 @@ Schedule Reels from a sidebar injected straight into instagram.com, then cross-p
 **In progress**
 - Website security scanner: an Express and Next.js app that scans a URL and reports fixes. The first phase covers security headers and TLS; browser scanning with Playwright, DNS checks (SPF, DKIM, DMARC) and exposed-file checks are next.
 - AI code explainer and refactoring assistant: Node.js and TypeScript, Passport OAuth and JWT, Prisma and PostgreSQL, Python AI services.
-- Habit and sleep tracker: Next.js 14, Prisma and PostgreSQL, JWT auth and Recharts analytics.
 
 > More on my [portfolio](https://manikanta-portfolio-pi.vercel.app/).
 
