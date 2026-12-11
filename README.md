@@ -33,10 +33,31 @@ What I care about when I build:
 
 Right now I'm working as a software developer, and I'm looking for **backend, full-stack or SDE roles** where I can own services end to end. Alongside that I'm practising DSA in C++, learning Java, and working toward Forward Deployed Engineering: building directly with customers on real problems.
 
-**Experience**
-- SDE Intern @ Sharp Peak
-- AI/ML Intern @ IIT Tirupati (DKGTrack)
-- Software Developer @ Minimalistic Technology
+
+---
+
+## Experience
+
+### Software Development Engineering Intern · Sharp Peak
+*March 2026 to present*
+- Migrating an enterprise client's IoT sensor and occupancy analytics dashboard onto the company's new TypeScript platform, deciding feature by feature what to keep, rebuild or move behind role-based access.
+- Rebuilding older client web apps on the new platform with full feature parity, starting from an audit of what the old app actually does.
+- Setting up sensor-analytics reports in the team's internal admin app.
+- Building and maintaining REST APIs in Node.js and Express, and keeping CI/CD running with GitHub Actions and Docker.
+- Working in an Agile team with sprint ceremonies and code reviews.
+
+### AI/ML Intern · IIT Tirupati
+*December 2025 to March 2026*
+- Built automated data preprocessing and evaluation pipelines in Python on Linux for the [DKGTrack](https://github.com/acyddl/DKGTrack) research framework.
+- Tuned hyperparameters and batching to bring down model inference time.
+- Wrote benchmarking and result-visualisation scripts, and documented findings in reports for the research team.
+
+### Software Developer · Minimalistic Technology
+*January 2025 to August 2025*
+- Designed MongoDB schemas and optimised queries behind Node.js and Express REST APIs.
+- Built React and Redux interfaces with reusable components, and wired them to those APIs.
+- Added error boundaries and monitoring so the UI kept working when a backend call failed.
+- Worked with product and design in an Agile team, with sprint planning, retrospectives and code reviews.
 
 ---
 
